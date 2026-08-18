@@ -92,7 +92,7 @@ Categorical features were encoded and numerical features were processed using a 
 The complete source code, trained model, test dataset, notebook, requirements file, and Streamlit application are available in the GitHub repository.
 
 **GitHub Repository:**  
-https://github.com/Kingswin/adult-income-classification-ml
+[https://github.com/Kingswin/adult-income-classification-ml](https://github.com/Kingswin/adult-income-classification-ml)
 
 ## 4. Models Used
 
@@ -121,7 +121,7 @@ The following metrics were used to compare the performance of the models:
 |---|---:|---:|---:|---:|---:|---:|
 | Logistic Regression | 0.8520 | 0.9081 | 0.7304 | 0.6053 | 0.6620 | 0.5724 |
 | Decision Tree | 0.8214 | 0.7587 | 0.6242 | 0.6378 | 0.6310 | 0.5132 |
-| K-Nearest Neighbor | 0.8389 | 0.8667 | 0.6835 | 0.6092 | 0.6442 | 0.5420 |
+| K-Nearest Neighbors | 0.8389 | 0.8667 | 0.6835 | 0.6092 | 0.6442 | 0.5420 |
 | Gaussian Naive Bayes | 0.5990 | 0.8174 | 0.3672 | 0.9336 | 0.5271 | 0.3736 |
 | **Random Forest** | **0.8558** | **0.9050** | **0.7289** | **0.6331** | **0.6777** | **0.5878** |
 
@@ -135,7 +135,7 @@ Logistic Regression achieved an accuracy of **85.20%** and the highest AUC of **
 
 The Decision Tree achieved an accuracy of **82.14%** and an AUC of **0.7587**. Its recall of **0.6378** was slightly higher than Logistic Regression, but its overall performance was lower based on accuracy, AUC, F1 score, and MCC.
 
-#### K-Nearest Neighbor
+#### K-Nearest Neighbors
 
 KNN achieved an accuracy of **83.89%** and an AUC of **0.8667**. Its performance was moderate across the evaluation metrics, but it did not outperform Logistic Regression or Random Forest overall.
 
@@ -173,11 +173,12 @@ The application provides:
 
 The Streamlit application provides the following functionality:
 
-- Loads the saved Random Forest model.
+- Provides a model selection dropdown for all five trained classification models.
 - Allows the user to upload a CSV test dataset.
 - Validates the uploaded dataset structure.
 - Separates the input features and target variable when the target is available.
-- Generates income predictions using the trained Random Forest model.
+- Loads the selected trained model dynamically.
+- Generates income predictions using the selected model.
 - Displays the prediction summary for:
   - `<=50K`
   - `>50K`
@@ -191,11 +192,23 @@ The Streamlit application provides the following functionality:
 - Displays the classification report.
 - Displays the confusion matrix.
 
+### Streamlit Application Workflow
+
+1. Select one of the five available classification models.
+2. Upload the test dataset in CSV format.
+3. The application validates the dataset structure.
+4. The selected model generates income predictions.
+5. The application displays the prediction summary and evaluation metrics.
+6. The classification report and confusion matrix are displayed.
+7. Prediction results can be downloaded as a CSV file.
+
 ### Final Deployment Model
 
-The **Random Forest** model was selected as the final deployment model based on its overall performance across the evaluation metrics.
+All five trained models are available for selection and evaluation in the Streamlit application.
 
-Final test-set performance:
+Based on the overall balance of the evaluation metrics, **Random Forest was selected as the final deployment model**.
+
+Final test-set performance of the Random Forest model:
 
 | Metric | Score |
 |---|---:|
@@ -224,13 +237,10 @@ test_data.csv
 ### Streamlit Application Link
 
 **Live Application:**  
-https://adult-income-classification-ml-r8ej4kk3rsxdeaipqxxawf.streamlit.app/
+[https://adult-income-classification-ml-r8ej4kk3rsxdeaipqxxawf.streamlit.app/](https://adult-income-classification-ml-r8ej4kk3rsxdeaipqxxawf.streamlit.app/)
 
 ---
 
-## Section 6 — Project Structure
-
-```markdown
 ## 6. Project Structure
 
 The project repository is organized as follows:
