@@ -201,6 +201,10 @@ model/
 └── random_forest_pipeline.joblib
 test_data.csv
 
+### Streamlit Application Link
+
+**Live Application:**  
+https://adult-income-classification-ml-r8ej4kk3rsxdeaipqxxawf.streamlit.app/
 
 ---
 
@@ -222,4 +226,3 @@ Assignment 2/
 │
 └── model/
     └── random_forest_pipeline.joblib
-
