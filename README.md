@@ -151,7 +151,23 @@ Based on the overall balance of the evaluation metrics, **Random Forest was sele
 
 ## 5. Streamlit Application
 
-The selected Random Forest model was integrated into a Streamlit web application to provide an interactive interface for income classification.
+The five trained classification models were integrated into a Streamlit web application with an interactive model selection dropdown. Users can select a model and upload the test dataset to generate predictions and evaluate the selected model.
+
+The application provides:
+
+- Model selection dropdown
+- CSV test dataset upload
+- Prediction summary
+- Accuracy
+- AUC
+- Precision
+- Recall
+- F1 Score
+- Matthews Correlation Coefficient (MCC)
+- Classification report
+- Confusion matrix
+- Prediction results
+- Downloadable prediction results
 
 ### Application Features
 
@@ -198,6 +214,10 @@ The Streamlit application uses the following files:
 app.py
 requirements.txt
 model/
+├── logistic_regression_pipeline.joblib
+├── decision_tree_pipeline.joblib
+├── knn_pipeline.joblib
+├── naive_bayes_pipeline.joblib
 └── random_forest_pipeline.joblib
 test_data.csv
 
@@ -225,4 +245,8 @@ Assignment 2/
 ├── ML_Assignment_2.ipynb
 │
 └── model/
+    ├── logistic_regression_pipeline.joblib
+    ├── decision_tree_pipeline.joblib
+    ├── knn_pipeline.joblib
+    ├── naive_bayes_pipeline.joblib
     └── random_forest_pipeline.joblib
