@@ -89,10 +89,10 @@ Categorical features were encoded and numerical features were processed using a 
 
 ## 3. GitHub Repository
 
-The complete source code, trained model, test dataset, notebook, requirements file, and Streamlit application are maintained in the GitHub repository.
+The complete source code, trained model, test dataset, notebook, requirements file, and Streamlit application are available in the GitHub repository.
 
 **GitHub Repository:**  
-`[Repository link will be added after GitHub repository creation]`
+https://github.com/Kingswin/adult-income-classification-ml
 
 ## 4. Models Used
 
