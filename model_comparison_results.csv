@@ -1,0 +1,6 @@
+ML Model,Accuracy,AUC,Precision,Recall,F1 Score,MCC
+Logistic Regression,0.852,0.9081,0.7304,0.6053,0.662,0.5724
+Decision Tree,0.8214,0.7587,0.6242,0.6378,0.631,0.5132
+K-Nearest Neighbor,0.8389,0.8667,0.6835,0.6092,0.6442,0.542
+Naive Bayes,0.599,0.8174,0.3672,0.9336,0.5271,0.3736
+Random Forest,0.8558,0.905,0.7289,0.6331,0.6777,0.5878
