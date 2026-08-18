@@ -234,12 +234,11 @@ model/
 └── random_forest_pipeline.joblib
 test_data.csv
 
+```
 ### Streamlit Application Link
 
 **Live Application:**  
 [https://adult-income-classification-ml-r8ej4kk3rsxdeaipqxxawf.streamlit.app/](https://adult-income-classification-ml-r8ej4kk3rsxdeaipqxxawf.streamlit.app/)
-
----
 
 ## 6. Project Structure
 
@@ -260,3 +259,4 @@ Assignment 2/
     ├── knn_pipeline.joblib
     ├── naive_bayes_pipeline.joblib
     └── random_forest_pipeline.joblib
+```

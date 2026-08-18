@@ -29,21 +29,43 @@ st.write(
 
 
 # Load model
-MODEL_PATH = "model/random_forest_pipeline.joblib"
+# Available models
+
+MODEL_PATHS = {
+    "Logistic Regression": "model/logistic_regression_pipeline.joblib",
+    "Decision Tree": "model/decision_tree_pipeline.joblib",
+    "K-Nearest Neighbour": "model/knn_pipeline.joblib",
+    "Gaussian Naive Bayes": "model/naive_bayes_pipeline.joblib",
+    "Random Forest": "model/random_forest_pipeline.joblib"
+}
+
+
+# Model selection
+st.subheader("Model Selection")
+
+selected_model_name = st.selectbox(
+    "Select a classification model",
+    list(MODEL_PATHS.keys()),
+    index=4
+)
 
 
 @st.cache_resource
-def load_model():
-    return joblib.load(MODEL_PATH)
+def load_model(model_path):
+    return joblib.load(model_path)
 
 
-model = load_model()
+model = load_model(
+    MODEL_PATHS[selected_model_name]
+)
 
-st.success("Random Forest model loaded successfully.")
+st.success(
+    f"{selected_model_name} model loaded successfully."
+)
 
 st.subheader("Model Information")
 
-st.write("**Model:** Random Forest")
+st.write(f"**Model:** {selected_model_name}")
 st.write("**Task:** Binary Classification")
 st.write("**Dataset:** Adult Income Dataset")
 st.write("**Target:** Income")
@@ -364,7 +386,7 @@ if uploaded_file is not None:
     )
 
     ax.set_title(
-        "Random Forest Confusion Matrix"
+        f"{selected_model_name} Confusion Matrix"
     )
 
 
